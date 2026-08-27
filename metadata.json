@@ -1,0 +1,6 @@
+{
+  "name": "Google Review QR System",
+  "description": "Professional Google Business review QR generator, customer review landing portal, multi-counter campaign manager, and scan-to-review analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
